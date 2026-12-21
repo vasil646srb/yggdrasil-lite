@@ -301,10 +301,6 @@ YGGSTACK_BIN=/path/to/yggstack bash tests/e2e.sh
   Cause not yet confirmed.
 - Not verified: TLS 1.2 negotiation with yggdrasil-go; the announce feature was removed.
 
-### License
-
-MPL-2.0
-
 ---
 
 ## Русский
